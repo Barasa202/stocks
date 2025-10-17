@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Inventory Portal — Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Inventory Dashboard</h1>
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="reports.html">Reports</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="controls">
+        <button id="export-xlsx">Export to Excel</button>
+        <button id="export-csv">Export CSV</button>
+        <label><input type="checkbox" id="show-low-stock" /> Highlight low stock</label>
+      </div>
+
+      <div id="summary" class="card" style="padding:12px;margin-bottom:12px;"></div>
+
+      <div class="card">
+        <table id="inventory-table" class="display" style="width:100%">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>Quick Charts</h3>
+        <canvas id="chart-stock" height="100"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><small>Inventory Portal — auto-generated</small></div></footer>
+
+  <!-- libs -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.7/dist/xlsx.full.min.js"></script>
+
+  <!-- data and app code -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
